@@ -1,0 +1,61 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Build and output
+dist/*
+!dist/.gitkeep
+build/
+out/
+target/
+coverage/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Cache
+.cache/
+__pycache__/
+.pytest_cache/
+
+# Python
+venv/
+.venv/
+*.pyc
+
+# Unity / Blender
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Uu]ser[Ss]ettings/
+*.blend1
+*.blend2
+
+# Local configuration
+*.local
